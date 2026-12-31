@@ -75,7 +75,7 @@ importers:
         version: 8.57.1
       eslint-config-prettier:
         specifier: ^10.0.0
-        version: 10.2.0(eslint@8.57.1)
+        version: 10.3.0(eslint@8.57.1)
       eslint-import-resolver-typescript:
         specifier: ^4.0.0
         version: 4.4.6(@typescript-eslint/utils@8.79.0(eslint@8.57.1)(typescript@5.9.3))(eslint-plugin-import@2.32.0)(eslint@8.57.1)
@@ -145,7 +145,7 @@ importers:
         version: 8.57.1
       eslint-config-prettier:
         specifier: ^10.0.0
-        version: 10.2.0(eslint@8.57.1)
+        version: 10.3.0(eslint@8.57.1)
       eslint-import-resolver-typescript:
         specifier: ^4.0.0
         version: 4.4.6(@typescript-eslint/utils@8.79.0(eslint@8.57.1)(typescript@5.9.3))(eslint-plugin-import@2.32.0)(eslint@8.57.1)
@@ -2222,8 +2222,8 @@ packages:
     resolution: {integrity: sha512-TtpcNJ3XAzx3Gq8sWRzJaVajRs0uVxA2YAkdb1jm2YkPz4G6egUFAyA3n5vtEIZefPk5Wa4UXbKuS5fKkJWdgA==}
     engines: {node: '>=10'}
 
-  eslint-config-prettier@10.2.0:
-    resolution: {integrity: sha512-cHIX3FC55lfB6ZTW6Gim/z4/y5kXu+GMGvlU8TJ6QzZFMs3M4SPiUvTx1jp8F7lE/hPv0pXAB3J7AcBo/DINvA==}
+  eslint-config-prettier@10.3.0:
+    resolution: {integrity: sha512-eJ3JpQvSw06A4l9S+W+XrOV7ZvDRACHJHibU232CvdU++1dZ5LlbSwi6zbsajrloLpF8TX4uxCTIskIRVeKClQ==}
     hasBin: true
     peerDependencies:
       eslint: '>=7.0.0'
@@ -7123,7 +7123,7 @@ snapshots:
 
   escape-string-regexp@4.0.0: {}
 
-  eslint-config-prettier@10.2.0(eslint@8.57.1):
+  eslint-config-prettier@10.3.0(eslint@8.57.1):
     dependencies:
       eslint: 8.57.1
 
